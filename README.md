@@ -1,5 +1,8 @@
 # 📊 Invoice Analysis
 
+[![CI](https://github.com/IsaacMartins12/Invoice_Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/IsaacMartins12/Invoice_Analysis/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Controle financeiro inteligente com IA local. Seus dados nunca saem do seu computador.**
 
 Faça upload das suas faturas de cartão de crédito em PDF e tenha uma visão completa dos seus gastos — categorizado automaticamente por inteligência artificial, com gráficos interativos e histórico mensal. Escaneie notas fiscais de mercado pelo QR Code e saiba exatamente pra onde vai cada centavo.
@@ -16,7 +19,7 @@ Diferente de apps como Guiabolso, Organizze ou Olivia, este sistema roda **100% 
 ## ✨ Funcionalidades
 
 ### Faturas de Cartão
-- **Upload de fatura PDF** — suporta Bradesco e Nubank (extensível para outros bancos)
+- **Upload de fatura PDF** — suporta Bradesco, Nubank e Inter (extensível para outros bancos)
 - **Extração precisa** — regex com 100% de acurácia nos valores
 - **Detecção automática** — banco, mês e ano extraídos automaticamente do PDF
 - **Categorização por IA** — LLM local classifica cada gasto automaticamente
@@ -129,7 +132,7 @@ python -m pytest tests/ -v
 |-------|--------|
 | Bradesco | ✅ Suportado |
 | Nubank | ✅ Suportado |
-| Inter | ✅ Em breve |
+| Inter | ✅ Suportado |
 | C6 Bank | 🔜 Em breve |
 | Itaú | 🔜 Em breve |
 

@@ -2,8 +2,17 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
 .env
 venv/
+.venv/
+
+# Local / test databases
+*.db
+*.sqlite
+*.sqlite3
 
 # Node
 node_modules/
@@ -19,3 +28,4 @@ Thumbs.db
 
 # Faturas (dados pessoais)
 faturas/
+*.pdf
